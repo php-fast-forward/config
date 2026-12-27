@@ -5,9 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.7.5] - 2026-11-11
+## [1.7.5] - 2026-12-27
 
 ### Changed
+
+- GitHub Actions(deps): Bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 in the github-actions group
+
+  Update dependencies: `actions/upload-pages-artifact`.
+
+  ([#50](https://github.com/php-fast-forward/config/pull/50), @dependabot[bot])
 
 - Group Dependabot dependency updates by ecosystem and dependency type. ([#49](https://github.com/php-fast-forward/config/pull/49))
 
